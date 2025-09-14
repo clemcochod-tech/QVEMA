@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Panier – Haven</title>
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+	<header class="header">
+		<div class="container nav">
+			<a class="brand" href="index.html"><img class="logo-img" src="assets/Capture d&#39;écran 2025-09-10 165255.png" alt="Logo Haven"><span>Haven</span></a>
+			<nav class="menu" aria-label="Navigation principale">
+				<a href="product.html">Produit</a>
+				<a href="partenaires.html">Partenaires</a>
+				<a href="contact.html">Contact</a>
+				<a class="button primary" href="#commander">Commander</a>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container">
+				<h1>Choisissez votre modèle Haven</h1>
+				<p class="lead">Sélectionnez le modèle qui correspond à vos besoins et personnalisez votre bague connectée.</p>
+			</div>
+		</section>
+
+		<section class="section" id="modeles">
+			<div class="container">
+				<div class="grid-3">
+					<div class="card">
+						<h3>Modèle Standard</h3>
+						<p><strong>199 €</strong></p>
+						<p class="help">Bague Haven de base avec toutes les fonctionnalités essentielles.</p>
+						<picture>
+							<img class="product-img" src="assets/Capture d&#39;écran 2025-09-10 193209.png" onerror="this.onerror=null; this.src='assets/rings.svg'" alt="Haven - Modèle Standard">
+						</picture>
+						<ul class="features">
+							<li>Capteurs de santé complets</li>
+							<li>Application mobile incluse</li>
+							<li>Mises à jour logicielles</li>
+							<li>Couleur standard (argent)</li>
+							<li><strong>1 mois d'abonnement premium gratuit</strong></li>
+						</ul>
+						<p><a class="button primary" href="#commander" onclick="selectModel('standard', 199)">Choisir ce modèle</a></p>
+					</div>
+
+					<div class="card">
+						<h3>Modèle Personnalisé</h3>
+						<p><strong>249 €</strong></p>
+						<p class="help">Bague Haven avec personnalisation couleur ou gravure.</p>
+						<picture>
+							<img class="product-img" src="assets/Capture d&#39;écran 2025-09-10 193922.png" onerror="this.onerror=null; this.src='assets/rings.svg'" alt="Haven - Modèle Personnalisé">
+						</picture>
+						<ul class="features">
+							<li>Toutes les fonctionnalités du modèle standard</li>
+							<li>Choix de couleur (or, argent, noir)</li>
+							<li>Gravure personnalisée (29,99 €)</li>
+							<li>Étui de transport premium</li>
+							<li><strong>3 mois d'abonnement premium gratuit</strong></li>
+						</ul>
+						<p><a class="button primary" href="#commander" onclick="selectModel('personnalise', 249)">Choisir ce modèle</a></p>
+					</div>
+
+					<div class="card">
+						<h3>Modèle Premium</h3>
+						<p><strong>299 €</strong></p>
+						<p class="help">Bague Haven avec couleur ET gravure personnalisées.</p>
+						<picture>
+							<img class="product-img" src="assets/Capture d&#39;écran 2025-09-10 103451.png" onerror="this.onerror=null; this.src='assets/rings.svg'" alt="Haven - Modèle Premium">
+						</picture>
+						<ul class="features">
+							<li>Toutes les fonctionnalités incluses</li>
+							<li>Couleur personnalisée incluse</li>
+							<li>Gravure personnalisée incluse</li>
+							<li>Étui de luxe + garantie étendue</li>
+							<li><strong>6 mois d'abonnement premium gratuit</strong></li>
+						</ul>
+						<p><a class="button primary" href="#commander" onclick="selectModel('premium', 299)">Choisir ce modèle</a></p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="commander">
+			<div class="container">
+				<h2>Finaliser votre commande</h2>
+				<div class="grid-3">
+					<div class="card">
+						<h3>Informations de livraison</h3>
+						<form onsubmit="event.preventDefault(); alert('Commande confirmée ! Nous vous contacterons sous 24h.');">
+							<label for="nom">Nom complet</label>
+							<input id="nom" name="nom" required>
+							
+							<label for="email">Email</label>
+							<input id="email" name="email" type="email" required>
+							
+							<label for="telephone">Téléphone</label>
+							<input id="telephone" name="telephone" type="tel" required>
+							
+							<label for="adresse">Adresse complète</label>
+							<textarea id="adresse" name="adresse" rows="3" required></textarea>
+							
+							<input class="button primary" type="submit" value="Confirmer la commande">
+						</form>
+					</div>
+
+					<div class="card">
+						<h3>Résumé de commande</h3>
+						<div id="resume-commande">
+							<p class="help">Sélectionnez un modèle pour voir le résumé</p>
+						</div>
+						<div class="notice">
+							<p><strong>Livraison :</strong> 5-7 jours ouvrés</p>
+							<p><strong>Garantie :</strong> 2 ans</p>
+							<p><strong>Retour :</strong> 30 jours</p>
+						</div>
+					</div>
+
+					<div class="card">
+						<h3>Options supplémentaires</h3>
+						<ul class="features">
+							<li><strong>Assurance étendue :</strong> +39 € (3 ans)</li>
+							<li><strong>Support premium :</strong> +15 €/mois</li>
+							<li><strong>Livraison express :</strong> +19 € (24h)</li>
+						</ul>
+						<p class="help">Ces options peuvent être ajoutées après votre commande.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="container">
+			<p>© 2025 Haven. <a href="product.html">Produit</a> · <a href="contact.html">Contact</a></p>
+		</div>
+	</footer>
+	
+	<script>
+		function selectModel(model, prix) {
+			const resume = document.getElementById('resume-commande');
+			let nomModel = '';
+			let description = '';
+			
+			switch(model) {
+				case 'standard':
+					nomModel = 'Modèle Standard';
+					description = 'Bague Haven de base avec toutes les fonctionnalités essentielles.';
+					break;
+				case 'personnalise':
+					nomModel = 'Modèle Personnalisé';
+					description = 'Bague Haven avec personnalisation couleur ou gravure.';
+					break;
+				case 'premium':
+					nomModel = 'Modèle Premium';
+					description = 'Bague Haven avec couleur ET gravure personnalisées.';
+					break;
+			}
+			
+			resume.innerHTML = `
+				<p><strong>${nomModel}</strong></p>
+				<p>${description}</p>
+				<p><strong>Prix : ${prix} €</strong></p>
+				<p class="help">TVA incluse</p>
+			`;
+			
+			// Scroll vers la section commande
+			document.getElementById('commander').scrollIntoView({ behavior: 'smooth' });
+		}
+	</script>
+	<script src="js/script.js" defer></script>
+</body>
+</html>

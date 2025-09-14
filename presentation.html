@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Présentation – Smart Ring (Oral 10 min)</title>
+	<link rel="stylesheet" href="css/styles.css">
+	<style>
+		@page { size: A4; margin: 16mm; }
+		.print-only { display: none; }
+		.slide {
+			background: white;
+			color: #0b1220;
+			border-radius: 12px;
+			padding: 20px;
+			margin: 16px 0;
+		}
+		.slide h2 { margin: 0 0 8px; }
+		.slide ul { margin: 8px 0 0 20px; }
+		.slide .small { color: #334155; font-size: 13px; }
+		.toolbar { position: sticky; top: 0; padding: 8px 0; background: rgba(15,23,42,.7); backdrop-filter: blur(6px); }
+		.toolbar .button { margin-right: 8px; }
+		.cover {
+			display: grid;
+			grid-template-columns: auto 1fr;
+			gap: 16px;
+			align-items: center;
+		}
+		.cover img { width: 56px; height: 56px; border-radius: 12px; object-fit: cover; }
+		.cover h1 { margin: 0; }
+		@media print {
+			.header, .footer, .toolbar { display: none !important; }
+			body { background: white; color: black; }
+			.slide { break-inside: avoid; background: white; color: black; border: 1px solid #e2e8f0; }
+		}
+	</style>
+</head>
+<body>
+	<header class="header">
+		<div class="container nav">
+			<a class="brand" href="index.html"><img class="logo-img" src="assets/Capture d&#39;écran 2025-09-10 165255.png" alt="Logo Haven"><span>Haven</span></a>
+			<nav class="menu"><a href="index.html">Accueil</a><a href="product.html">Produit</a><a href="contact.html">Contact</a></nav>
+		</div>
+	</header>
+
+	<div class="toolbar">
+		<div class="container">
+			<button class="button primary" onclick="window.print()">Télécharger en PDF</button>
+			<a class="button" href="index.html">Voir le site</a>
+		</div>
+	</div>
+
+	<main class="section">
+		<div class="container">
+			<div class="slide cover">
+				<img src="assets/Capture d&#39;écran 2025-09-10 165255.png" alt="Logo Haven">
+				<div>
+					<h1>Présentation – Haven</h1>
+					<p class="small">Pitch 10 minutes – produit, valeur, parcours, business</p>
+				</div>
+			</div>
+
+			<div class="slide">
+				<h2>1) Problème</h2>
+				<ul>
+					<li>30–60 % des voyageurs subissent des troubles digestifs/respiratoires.</li>
+					<li>Risque accru en pays chauds : déshydratation, intoxications, fatigue.</li>
+					<li>Besoins: alerte précoce, conseils simples, données protégées.</li>
+				</ul>
+			</div>
+
+			<div class="slide">
+				<h2>2) Solution</h2>
+				<ul>
+					<li>Bague avec capteurs (température, FC, HRV, hydratation indirecte).</li>
+					<li>IA embarquée: détection d’anomalies et score bien‑être.</li>
+					<li>App mobile: conseils, journal, partage sécurisé.</li>
+				</ul>
+			</div>
+
+			<div class="slide">
+				<h2>3) Utilisateurs cibles</h2>
+				<ul>
+					<li>Voyageurs individuels et familles (sérénité, clarté).</li>
+					<li>Seniors et personnes sensibles (sécurité, partage proche).</li>
+					<li>Aventuriers/trekkeurs (hors‑ligne, autonomie).</li>
+				</ul>
+			</div>
+
+			<div class="slide">
+				<h2>4) Proposition de valeur</h2>
+				<ul>
+					<li>Détection précoce + recommandations actionnables.</li>
+					<li>Données chiffrées, conformité RGPD.</li>
+					<li>Formules flexibles: achat, location, premium.</li>
+				</ul>
+			</div>
+
+			<div class="slide">
+				<h2>5) Design & parcours</h2>
+				<ul>
+					<li>Navigation simple (Accueil, Produit, Contact, Partenaires, Panier).</li>
+					<li>Clarté visuelle (thème clair, cartes, grilles, illustrations SVG).</li>
+					<li>Accès aux infos clés en ≤ 3 clics.</li>
+					<li>Page panier avec 3 modèles (Standard, Personnalisé, Premium).</li>
+					<li>Abonnements premium gratuits inclus (1-6 mois selon modèle).</li>
+				</ul>
+			</div>
+
+			<div class="slide">
+				<h2>6) Business model (résumé)</h2>
+				<ul>
+					<li>Vente de l'anneau (199–299 €) avec abonnement premium gratuit inclus.</li>
+					<li>Location courte durée (5–10 €/jour) via partenaires.</li>
+					<li>Abonnement premium (5–15 €/mois) : assistance, contenus.</li>
+					<li>B2B: assurances (AXA, Allianz), tourisme (Club Med, TUI), distribution.</li>
+				</ul>
+				<p class="small">Source: canevas du brief (partenaires, segments, valeur, canaux, revenus).</p>
+			</div>
+
+			<div class="slide">
+				<h2>7) Appel à l'action</h2>
+				<ul>
+					<li>Demander une démo</li>
+					<li>Pré‑commande / liste d'attente</li>
+					<li>Choisir son modèle (Standard/Personnalisé/Premium)</li>
+				</ul>
+				<p class="small">Site: index → product → panier → commande.</p>
+			</div>
+		</div>
+	</main>
+
+	<footer class="footer">
+		<div class="container">
+			<p>© 2025 Haven · <a href="index.html">Retour au site</a></p>
+		</div>
+	</footer>
+	<script>
+		// auto print with ?print=1
+		if (new URLSearchParams(location.search).get('print') === '1') {
+			window.addEventListener('load', () => setTimeout(() => window.print(), 250));
+		}
+	</script>
+</body>
+</html>

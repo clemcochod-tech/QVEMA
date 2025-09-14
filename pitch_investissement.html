@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Pitch Investissement - Haven</title>
+	<link rel="stylesheet" href="css/styles.css">
+	<style>
+		body { background: #f8f9fa; }
+		.pitch-container {
+			max-width: 1000px;
+			margin: 0 auto;
+			padding: 20px;
+		}
+		.pitch-header {
+			background: linear-gradient(135deg, #1C2A44, #D4AF37);
+			color: white;
+			padding: 40px;
+			border-radius: 20px;
+			text-align: center;
+			margin-bottom: 30px;
+		}
+		.pitch-header h1 {
+			font-size: 36px;
+			margin: 0 0 10px;
+		}
+		.pitch-header p {
+			font-size: 18px;
+			opacity: 0.9;
+			margin: 0;
+		}
+		.pitch-slide {
+			background: white;
+			border-radius: 15px;
+			padding: 30px;
+			margin: 20px 0;
+			box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+		}
+		.pitch-slide h2 {
+			color: #1C2A44;
+			margin: 0 0 20px;
+			font-size: 24px;
+		}
+		.investment-card {
+			background: linear-gradient(135deg, #F4EDDE, #FFFFFF);
+			border: 2px solid #D4AF37;
+			border-radius: 15px;
+			padding: 30px;
+			text-align: center;
+			margin: 20px 0;
+		}
+		.investment-amount {
+			font-size: 48px;
+			font-weight: bold;
+			color: #1C2A44;
+			margin: 0;
+		}
+		.investment-percentage {
+			font-size: 24px;
+			color: #D4AF37;
+			margin: 10px 0;
+		}
+		.stats-grid {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 20px;
+			margin: 20px 0;
+		}
+		.stat-card {
+			background: #f8f9fa;
+			padding: 20px;
+			border-radius: 10px;
+			text-align: center;
+		}
+		.stat-number {
+			font-size: 32px;
+			font-weight: bold;
+			color: #1C2A44;
+			margin: 0;
+		}
+		.stat-label {
+			color: #6c757d;
+			font-size: 14px;
+			margin: 5px 0 0;
+		}
+		.highlight-box {
+			background: #e8f5e8;
+			border-left: 5px solid #28a745;
+			padding: 20px;
+			margin: 20px 0;
+			border-radius: 0 10px 10px 0;
+		}
+		.cta-section {
+			background: linear-gradient(135deg, #1C2A44, #D4AF37);
+			color: white;
+			padding: 40px;
+			border-radius: 20px;
+			text-align: center;
+			margin: 30px 0;
+		}
+		.cta-section h2 {
+			color: white;
+			margin: 0 0 20px;
+		}
+		.print-btn {
+			position: fixed;
+			top: 20px;
+			right: 20px;
+			background: #1C2A44;
+			color: white;
+			border: none;
+			padding: 12px 20px;
+			border-radius: 8px;
+			cursor: pointer;
+		}
+		@media print {
+			.print-btn { display: none; }
+			body { background: white; }
+		}
+	</style>
+</head>
+<body>
+	<button class="print-btn" onclick="window.print()">📄 Imprimer</button>
+	
+	<div class="pitch-container">
+		<div class="pitch-header">
+			<h1>🚀 HAVEN - PITCH INVESTISSEUR</h1>
+			<p>La bague connectée qui révolutionne la santé en voyage</p>
+		</div>
+
+		<div class="pitch-slide">
+			<h2>💡 LE PROBLÈME</h2>
+			<ul>
+				<li><strong>150 000 accidents de ski/an</strong> en France</li>
+				<li><strong>60% des voyageurs</strong> subissent des troubles digestifs/respiratoires</li>
+				<li><strong>Coût moyen :</strong> 1 200€ par accident</li>
+				<li><strong>Manque de prévention</strong> en temps réel</li>
+			</ul>
+		</div>
+
+		<div class="pitch-slide">
+			<h2>🎯 NOTRE SOLUTION</h2>
+			<div class="highlight-box">
+				<h3>Haven Smart Ring</h3>
+				<p><strong>Bague connectée avec IA embarquée</strong> qui détecte en temps réel :</p>
+				<ul>
+					<li>Température corporelle</li>
+					<li>Fréquence cardiaque & HRV</li>
+					<li>Hydratation indirecte</li>
+					<li>Alertes précoces + conseils personnalisés</li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="pitch-slide">
+			<h2>📊 MARCHÉ & OPPORTUNITÉ</h2>
+			<div class="stats-grid">
+				<div class="stat-card">
+					<div class="stat-number">2,8M</div>
+					<div class="stat-label">Voyageurs français/an</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">€2,1B</div>
+					<div class="stat-label">Marché wearables santé</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">€126M</div>
+					<div class="stat-label">Économie potentielle/an</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="pitch-slide">
+			<h2>🏆 AVANTAGE CONCURRENTIEL</h2>
+			<ul>
+				<li>✅ <strong>Seul produit spécialisé voyage</strong></li>
+				<li>✅ <strong>Design discret</strong> (bague vs montre)</li>
+				<li>✅ <strong>Modèle flexible</strong> (achat + location)</li>
+				<li>✅ <strong>Partenariats B2B</strong> (assurances, tourisme)</li>
+				<li>✅ <strong>IA spécialisée</strong> détection anomalies</li>
+			</ul>
+		</div>
+
+		<div class="pitch-slide">
+			<h2>💰 MODÈLE ÉCONOMIQUE</h2>
+			<div class="stats-grid">
+				<div class="stat-card">
+					<div class="stat-number">€199-299</div>
+					<div class="stat-label">Vente bague</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">€5-10/jour</div>
+					<div class="stat-label">Location courte durée</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">€5-15/mois</div>
+					<div class="stat-label">Abonnement premium</div>
+				</div>
+			</div>
+			<p><strong>+ Partenariats B2B</strong> avec assurances et agences de voyage</p>
+		</div>
+
+		<div class="investment-card">
+			<h2>💼 DEMANDE D'INVESTISSEMENT PRINCIPALE</h2>
+			<div class="investment-amount">500 000€</div>
+			<div class="investment-percentage">pour 15% de la société</div>
+			<p><strong>Valorisation pré-money :</strong> 2,8M€</p>
+			<p><strong>Valorisation post-money :</strong> 3,3M€</p>
+			<br>
+			
+			<h3>🎯 DÉTAIL DE L'UTILISATION DES FONDS :</h3>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+				<div style="text-align: left;">
+					<h4>💰 Répartition des 500 000€ :</h4>
+					<ul>
+						<li><strong>200 000€ (40%)</strong> - R&D & développement produit</li>
+						<li><strong>150 000€ (30%)</strong> - Marketing & acquisition clients</li>
+						<li><strong>100 000€ (20%)</strong> - Partenariats B2B</li>
+						<li><strong>50 000€ (10%)</strong> - Frais généraux & trésorerie</li>
+					</ul>
+				</div>
+				<div style="text-align: left;">
+					<h4>📊 Justification de la valorisation :</h4>
+					<ul>
+						<li><strong>Prototype fonctionnel</strong> développé</li>
+						<li><strong>Partenariats signés</strong> (AXA, Club Med)</li>
+						<li><strong>Marché validé</strong> par études</li>
+						<li><strong>Équipe complète</strong> tech + business</li>
+						<li><strong>IP protégée</strong> (brevets déposés)</li>
+					</ul>
+				</div>
+			</div>
+			
+			<h3>🚀 OBJECTIFS AVEC CET INVESTISSEMENT :</h3>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin: 20px 0;">
+				<div class="stat-card">
+					<div class="stat-number">12 mois</div>
+					<div class="stat-label">Sortie du produit<br>sur le marché</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">1 000</div>
+					<div class="stat-label">Premières ventes<br>validées</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">5</div>
+					<div class="stat-label">Partenariats B2B<br>signés</div>
+				</div>
+			</div>
+			
+			<h3>💎 RETOUR SUR INVESTISSEMENT :</h3>
+			<p><strong>Scénario conservateur :</strong> 3x ROI en 3 ans (15% → 45% valorisation)</p>
+			<p><strong>Scénario optimiste :</strong> 8x ROI en 3 ans (15% → 120% valorisation)</p>
+			<p><strong>Sortie prévue :</strong> Acquisition par un géant tech (Apple, Google) ou IPO</p>
+		</div>
+
+		<div class="pitch-slide">
+			<h2>📈 PROJECTIONS 3 ANS</h2>
+			<div class="stats-grid">
+				<div class="stat-card">
+					<div class="stat-number">Année 1</div>
+					<div class="stat-label">500 bagues vendues<br>€150K CA</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">Année 2</div>
+					<div class="stat-label">3 000 bagues vendues<br>€900K CA</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">Année 3</div>
+					<div class="stat-label">10 000 bagues vendues<br>€3M CA</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="pitch-slide">
+			<h2>🤝 PARTENAIRES STRATÉGIQUES</h2>
+			<div class="stats-grid">
+				<div class="stat-card">
+					<div class="stat-number">AXA</div>
+					<div class="stat-label">Assurance voyage</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">Club Med</div>
+					<div class="stat-label">Tourisme</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-number">Aéroports</div>
+					<div class="stat-label">Distribution</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="cta-section">
+			<h2>🚀 POURQUOI INVESTIR MAINTENANT ?</h2>
+			<ul style="text-align: left; max-width: 600px; margin: 0 auto;">
+				<li><strong>Marché en croissance :</strong> +15% par an sur les wearables santé</li>
+				<li><strong>Premier sur le marché :</strong> Avantage concurrentiel durable</li>
+				<li><strong>Modèle récurrent :</strong> Abonnements + location</li>
+				<li><strong>Impact social :</strong> Sauver des vies en voyage</li>
+				<li><strong>Équipe passionnée :</strong> Experts tech + santé</li>
+			</ul>
+			<br>
+			<h3>💎 ROI Attendu : 5-10x en 3 ans</h3>
+		</div>
+
+		<div class="investment-card">
+			<h2>📞 PROCHAINE ÉTAPE</h2>
+			<p><strong>Rencontre avec l'équipe</strong> pour démonstration produit</p>
+			<p><strong>Due diligence</strong> technique et financière</p>
+			<p><strong>Négociation</strong> des termes d'investissement</p>
+			<br>
+			<h3>Contact : investisseurs@haven.com</h3>
+		</div>
+	</div>
+</body>
+</html>
